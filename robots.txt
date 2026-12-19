@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ashwinicommunications.netlify.app/sitemap.xml
